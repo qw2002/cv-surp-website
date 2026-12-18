@@ -57,3 +57,11 @@ Slate pages are built in Slate's own form builder, so this folder holds instruct
 - `CV-SURP-website-review.zip`, for mentors and colleagues: the draft website and the flyer PDF, with a README-FIRST.txt asking each mentor to check their field, description, title, and RPI link.
 
 Rebuild these zips after any edits; they are snapshots.
+
+## 5. GitHub and the live draft site
+
+- Repository (public): https://github.com/qw2002/cv-surp-website
+- Live site (GitHub Pages): https://qw2002.github.io/cv-surp-website/
+- Every push to `main` republishes the `advertisement/` folder automatically (`.github/workflows/pages.yml`), within about a minute.
+- `slate-submission/` and `share/` are kept out of the repository by `.gitignore`.
+- The site still carries a "Draft" bar and asks search engines not to list it (`noindex`). Remove both when it is final.
