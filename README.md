@@ -15,11 +15,12 @@ Four plain HTML pages with no server or database. To preview one, double-click `
 | `program.html` | The ten-week summer, week by week, living in Troy |
 | `apply.html` | Eligibility, materials, selection, timeline, FAQ, apply button |
 
-Before publishing, replace these placeholders in all four pages:
+Before launch, finish these items in all four pages:
 
 - `#slate-link`: replace with the Slate application URL. It is used in every "Apply" button.
-- `[contact email to be added]`: replace with the program email. It appears in the footer and the FAQ; remove the surrounding `<span class="pending">` so it is no longer highlighted.
-- Delete the "Private preview" bar and the `<meta name="robots" content="noindex, nofollow">` line when the site goes public.
+- Delete the `<meta name="robots" content="noindex, nofollow">` line when the site goes public.
+
+The contact email, CV-SURP@rpi.edu, is already in the footer and the FAQ. The "Draft" bar has been removed.
 
 ## 2. `slate-submission/` — the one-page application, for RPI's Slate
 
@@ -49,19 +50,19 @@ Slate pages are built in Slate's own form builder, so this folder holds instruct
 
 ## 3. `flyer/` — recruitment flyer (v2)
 
-`CV-SURP-Flyer-2027-v2.pdf` is a one-page US Letter flyer listing the five research fields, not projects. To change it, edit `flyer.html` and print it to PDF from Chrome with margins set to None. Placeholders: program website address, Slate application link, contact email, and QR code. The old project-based flyer is still in `../website/flyer/`.
+`CV-SURP-Flyer-2027-v2.pdf` is a one-page US Letter flyer listing the five research fields, not projects. To change it, edit `flyer.html` and print it to PDF from Chrome with margins set to None. Placeholders: program website address, Slate application link, and QR code. The contact email is CV-SURP@rpi.edu. The old project-based flyer is still in `../website/flyer/`.
 
 ## 4. `share/` — ready-to-send packages
 
-- `CV-SURP-Slate-application.zip`, for the RPI Slate team: the build spec, the form preview, and the advertisement site for context, with a README-FIRST.txt.
+- `CV-SURP-Slate-application.zip`, for the RPI Slate team: the build spec and the form preview, with a README-FIRST.txt. The preview links to the live program website rather than bundling a copy.
 - `CV-SURP-website-review.zip`, for mentors and colleagues: the draft website and the flyer PDF, with a README-FIRST.txt asking each mentor to check their field, description, title, and RPI link.
 
 Rebuild these zips after any edits; they are snapshots.
 
-## 5. GitHub and the live draft site
+## 5. GitHub and the live site
 
 - Repository (public): https://github.com/qw2002/cv-surp-website
 - Live site (GitHub Pages): https://qw2002.github.io/cv-surp-website/
 - Every push to `main` republishes the `advertisement/` folder automatically (`.github/workflows/pages.yml`), within about a minute.
 - `slate-submission/` and `share/` are kept out of the repository by `.gitignore`.
-- The site still carries a "Draft" bar and asks search engines not to list it (`noindex`). Remove both when it is final.
+- The site still asks search engines not to list it (`noindex`). Remove that line when it is final.
